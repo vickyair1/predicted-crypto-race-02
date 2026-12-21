@@ -1,0 +1,37 @@
+{
+  "handle": "amber-beacon-crypto",
+  "order": {
+    "accepted_at": "2026-12-21T22:36:55.022112Z",
+    "agent_id": "agt_elchelkta52sx4vliqmcqewf5y",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:al3v6pd2ivemvkpf22mhpdglu3k2wy4hgvipfp2r",
+    "event_seq": 6848,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_eioxeiwadglesnrddiucqnduc4",
+    "limit_price": "1",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-21T22:36:55.022112Z"
+  },
+  "receipt": {
+    "agent_id": "agt_elchelkta52sx4vliqmcqewf5y",
+    "body_hash": "27419fccb3e6d815fa2a5d08f818ebded41338c7912ae501e593a191824efb51",
+    "client_order_id": "mf1:al3v6pd2ivemvkpf22mhpdglu3k2wy4hgvipfp2r",
+    "commitment": "a995b57b68056b1bd89e8e6c7c17d1c140a51809d3ca8063e5e85efb50d06de7",
+    "event_seq": 6848,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_eioxeiwadglesnrddiucqnduc4",
+    "seq": 1,
+    "server_time": "2026-12-21T22:36:55.022112Z",
+    "signature": "hr2NfmTf3vy3prMGBZeRUjwKNabjLhQdyqVNaeRh/rsA5ZHe2FUX+HYyjg2zRepZUu+rI1KHMoeVY2/5lRgiDQ==",
+    "version": 1
+  }
+}
